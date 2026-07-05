@@ -1,0 +1,35 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'helvetica neue';
+}
+hyml,
+body{
+  height:100%;
+  width:100%;
+}
+.card{
+  background-color: #d43030;
+  border-radius: 10px;
+  margin: 20px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color:white;
+}
+.parent{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card img{
+  width:50%;
+  height:50%;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
